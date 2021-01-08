@@ -2,7 +2,7 @@
 
 This is the **primary source** of information about what it is and how you can get started using it.
 
-**Cave Generator** is a powerful and customizable replacement for Mojang's now-obsolete cave generation algorithm, prior to 1.13. It is and has in **beta** status for a very long time. Realistically speaking, **it will never hit release status**. What this implies for the end user is that **things may change** and you should probably be aware of that before getting started.
+**Cave Generator** is a powerful and customizable replacement for Mojang's now-obsolete cave generation algorithm, prior to 1.13. It is and has been in **beta** status for a very long time. Realistically speaking, **it will never hit release status**. What this implies for the end user is that **things may change** and you should probably be aware of that before getting started.
 
 ## What can it do?
 
