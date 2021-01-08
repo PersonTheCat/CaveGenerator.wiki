@@ -27,7 +27,7 @@ Don't want to create presets? That's no problem. Cave Generator comes bundled wi
 Due to lack of availability, this mod generally goes through intermittent development cycles. However, I am always available on [Discord](https://discord.gg/UNsXfvA). Please join us there if you have feedback or need help following this guide.
 
 ## More Info
-[Continue to getting started.](https://github.com/PersonTheCat/CaveGenerator/wiki)
+[Continue to initial setup.](https://github.com/PersonTheCat/CaveGenerator/wiki/Initial-Setup)
 
 ### Notes for the future:
 I would *love* to update this mod to 1.16 (and especially 1.17), but this will take an enormous amount of time (several months - 1 year). Caves are a lot different since 1.13 and I would need to both **research** how the new tunnel generation algorithm works and determine an **entirely new set of fields** to accommodate all of the values it uses. If you are interested in help me accomplish this task, you can always find me on Discord, or [create a PR](https://github.com/PersonTheCat/CaveGenerator/compare) and let me know how you can help. Thanks!
