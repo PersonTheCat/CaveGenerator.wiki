@@ -1,3 +1,1 @@
-# Cave Generator Commands
-
 Stub
