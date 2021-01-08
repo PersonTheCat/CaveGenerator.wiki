@@ -1,3 +1,3 @@
-### Config File
+# Config File
 
 Stub
