@@ -23,4 +23,5 @@ There is another intended solution for stopping your `caverns` from generating i
 
 An even better solution is to add a blob generator directly to the mod. I currently do not have time to research how such a generator would be implemented. Please submit a PR or contact me on Discord if you do.
 
+## Continue reading
 [Continue to Enabling Presets.](https://github.com/PersonTheCat/CaveGenerator/wiki/Enabling-Presets)
