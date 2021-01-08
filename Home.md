@@ -12,7 +12,7 @@ Short answer: **a lot**.
 
 Check out [this gallery](https://imgur.com/gallery/3piJfKG) for screenshots showing off its different features.
 
-## How it Works
+## How it works
 
 This mod works by creating any number of **preset files** which are loaded independently of your world settings. Presets are written in [Hjson](https://hjson.github.io/), which is just like regular JSON with relaxed syntax requirements. There are some additional rules, but ultimately, they are just settings files. There are a *lot* of settings.
 
@@ -26,8 +26,16 @@ Don't want to create presets? That's no problem. Cave Generator comes bundled wi
 
 Due to lack of availability, this mod generally goes through intermittent development cycles. However, I am always available on [Discord](https://discord.gg/UNsXfvA). Please join us there if you have feedback or need help following this guide.
 
-## More Info
-[Continue to initial setup.](https://github.com/PersonTheCat/CaveGenerator/wiki/Initial-Setup)
+## A note about future development:
 
-#### Notes for the future:
-I would *love* to update this mod to 1.16 (and especially 1.17), but this will take an enormous amount of time (several months - 1 year). Caves are a lot different since 1.13 and I would need to both **research** how the new tunnel generation algorithm works and determine an **entirely new set of fields** to accommodate all of the values it uses. If you are interested in helping me accomplish this task, you can always find me on Discord, or [create a PR](https://github.com/PersonTheCat/CaveGenerator/compare) and let me know how you can help. Thanks!
+I would *love* to update this mod to 1.16 (and especially 1.17), but this will take an enormous amount of time (several months - 1 year). Caves are a lot different since 1.13. Here's what I would need to get that going:
+- **Research** into how the new tunnel generation algorithm works
+- Information about which **fields** it uses and which ones could feasibly be customized, and
+- How to **register** the new generator as a `WorldCarver`, replacing the old one.
+
+If you can help me answer any of these questions or even setup a skeleton, that would be extraordinarily helpful. Please message me on Discord or 
+[create a PR](https://github.com/PersonTheCat/CaveGenerator/compare) and let me know how you can help. Thanks!
+
+## More Info
+
+[Continue to initial setup.](https://github.com/PersonTheCat/CaveGenerator/wiki/Initial-Setup)
