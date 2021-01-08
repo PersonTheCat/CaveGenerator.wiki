@@ -1,3 +1,1 @@
-# Initial Setup
-
 Stub
