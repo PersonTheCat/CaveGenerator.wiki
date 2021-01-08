@@ -1,3 +1,0 @@
-# About Cave Generator
-
-Stub
