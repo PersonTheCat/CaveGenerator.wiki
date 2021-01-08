@@ -1,3 +1,0 @@
-# Using Preset Variables
-
-Stub
