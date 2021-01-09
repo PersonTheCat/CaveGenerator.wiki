@@ -79,7 +79,7 @@ colors: RED
 
 ### Variables
 
-Cave Generator has built in support for declaring variables. Variables are not required for writing presets. They are here to help you organize your files and improve readability. They will be discussed more on a later page <Todo: link me>.
+Cave Generator has built in support for declaring variables. Variables are not required for writing presets. They are here to help you organize your files and improve readability. They will be discussed more on a [later page](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Variables).
 
 For now, here is a simple example of how they look:
 ```
