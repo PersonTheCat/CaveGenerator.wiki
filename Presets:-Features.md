@@ -18,7 +18,11 @@ You can change the shapes and sizes of these tunnels by messing with all sorts o
 
 ### Caverns
 
-The cavern generator is probably the most exciting part of Cave Generator. Each cavern generator 
+The cavern generator is probably the most exciting part of Cave Generator. Each cavern generator includes a series of conditions and an array of `noise3D` blocks. More on those [later](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types). These noise settings give you full control over [FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) and a few extra features. 
+
+Every `caverns` object is equipped with two `noise2D` blocks, under `ceiling` and `floor`, which are used for smoothly capping off all of your `noise3D` generators. For best performance, you should try to keep all of your caverns in **one single preset** to avoid redundant ceiling and floor controllers.
+
+This algorithm works by checking each and every coordinate in the given height range against one of main noise generation algorithms. Take a look at [this page on FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) for a few extra details.
 
 ### Clusters
 
