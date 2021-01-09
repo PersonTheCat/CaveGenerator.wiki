@@ -10,7 +10,7 @@ Cave generator comes equipped with a number of world decorators that you can cus
 
 ### Tunnels
 
-This is the main generator used by the vanilla game to generate tunnels underground. Most of the values used by the original algorithm have been named and incorporated into the presets so that you can customize them.
+The `tunnels` feature is the main generator used by the vanilla game to generate tunnels underground. Most of the values used by the original algorithm have been named and incorporated into the presets so that you can customize them.
 
 You can change the shapes and sizes of these tunnels by messing with all sorts of angles and radii. More on that later.
 
@@ -18,7 +18,7 @@ This algorithm works by generating a series of coordinates, each of which are se
 
 ### Caverns
 
-The cavern generator is probably the most exciting part of Cave Generator. Each cavern generator includes a series of conditions and an array of `noise3D` blocks. More on those [later](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types). These noise settings give you full control over [FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) and a few extra features. 
+The `caverns` generator is probably the most exciting part of Cave Generator. Each cavern generator includes a series of conditions and an array of `noise3D` blocks. More on those [later](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types). These noise settings give you full control over [FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) and a few extra features. 
 
 Every `caverns` object is equipped with two `noise2D` blocks, under `ceiling` and `floor`, which are used for smoothly capping off all of your `noise3D` generators. For best performance, you should try to keep all of your caverns in **one single preset** to avoid redundant ceiling and floor controllers.
 
