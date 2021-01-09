@@ -26,6 +26,8 @@ This algorithm works by checking each and every coordinate in the given height r
 
 ### Clusters
 
+The `clusters` generator is nothing more than a giant sphere generator that can generate sphere segments in one chunk at a time. These spheres may be stretched or skewed on any axis to create various effects. It can be used to cover your walls with different stone types or even as a makeshift blob generator by adding an optional `noise3D` block to determine which blocks actually get placed. It is able to place any block, including air. 
+
 ### Stone Layers
 
 ### Large Stalactites
