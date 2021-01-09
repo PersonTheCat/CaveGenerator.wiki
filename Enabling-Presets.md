@@ -12,4 +12,4 @@ You should be aware that **each preset will run its own generators**. This means
 
 ## Continue reading
 
-[Continue to preset features.](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Features)
+[Continue to using Hjson.](https://github.com/PersonTheCat/CaveGenerator/wiki/Using-Hjson)
