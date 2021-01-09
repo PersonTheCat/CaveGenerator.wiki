@@ -120,6 +120,10 @@ colors: [ "RED", "GREEN", "BLUE" ]
 card: { "type": "VISA", "number": "Nice try, Satan." }
 ```
 
+## Using regular JSON
+
+Don't want to use Hjson? You can simply write your presets in regular JSON and everything will be parsed as expected. Be aware that if your preset does get updated, it will be rewritten with the regular Hjson syntax. You can avoid this by extending your file with `.json` instead of `.cave` or `.hjson`. If you would like to convert an existing preset to JSON, you can run the command `/cave tojson <name>`, where `<name>` is the name of your preset file, with or without the extension. You can also convert any regular JSON file in your presets directory to Hjson by running the command `/cave tohjson <name>`.
+
 ## More information
 
 Take a look at [hjson.org](https://hjson.github.io/) for more details about the Hjson project and what it can do. There is also a [very helpful linter](https://hjson.github.io/try.html) online which can check your syntax for you, highlight special tokens, and display them in regular JSON. You may find it easier to write your presets directly in this window so you can clearly see what is happening as you do. 
