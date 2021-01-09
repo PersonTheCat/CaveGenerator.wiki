@@ -33,7 +33,7 @@ I would *love* to update this mod to 1.16 (and especially 1.17), but this will t
 - Information about which **fields** it uses and which ones could feasibly be customized, and
 - How to **register** the new generator as a `WorldCarver`, replacing the old one.
 
-If you can help me answer any of these questions or even setup a skeleton, that would be extraordinarily helpful. Please message me on Discord or 
+If you can help me answer any of these questions or even setup a skeleton, that would be extraordinarily helpful. Please message me on [Discord](https://discord.gg/UNsXfvA) or 
 [create a PR](https://github.com/PersonTheCat/CaveGenerator/compare) and let me know how you can help. Thanks!
 
 ## More Info
