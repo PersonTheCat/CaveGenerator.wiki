@@ -49,7 +49,7 @@ Note that `clusters` are the **very first feature** to generate underground.
 
 The `stoneLayers` feature is used to place a series of noise-based layers of blocks underground. This looks great when using several similar layers across all of your biomes, but it is not very advanced and could use work. As always, if you are able to contribute, please create a PR or send me a message on [Discord](https://discord.gg/UNsXfvA) and let me know how you can help.
 
-<img src="https://i.imgur.com/hfgMgpw.png" width=960 height=520 alt="Stone layers"></img>
+<img src="https://i.imgur.com/8V1S3IJ.png" width=960 height=520 alt="Stone layers"></img>
 
 These layers generate **immediately after clusters**.
 
