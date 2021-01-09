@@ -126,4 +126,6 @@ Take a look at [hjson.org](https://hjson.github.io/) for more details about the 
 
 ## Continue reading
 
-[Continue to presets: features](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Features)
+[Continue to presets: features.](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Features)
+
+[Skip to writing presets.](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started)
