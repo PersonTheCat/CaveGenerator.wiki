@@ -6,7 +6,7 @@ Before you get started writing presets, you should have some awareness of what a
 
 ## Features
 
-Cave generator comes equipped with a number of world decorators that you can customize, mix, and match to create various effects. Here is a list of those features, what they do, and a few screenshots showing them off.
+Cave generator comes equipped with a number of world decorators that you can customize, mix, and match to create various effects underground. Here is a list of those features, what they do, and a few screenshots showing them off.
 
 ### Conditions
 
