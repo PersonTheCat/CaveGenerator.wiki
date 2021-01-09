@@ -125,3 +125,5 @@ card: { "type": "VISA", "number": "Nice try, Satan." }
 Take a look at [hjson.org](https://hjson.github.io/) for more details about the Hjson project and what it can do. There is also a [very helpful linter](https://hjson.github.io/try.html) online which can check your syntax for you, highlight special tokens, and display them in regular JSON. You may find it easier to write your presets directly in this window so you can clearly see what is happening as you do. 
 
 ## Continue reading
+
+[Continue to presets: features](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Features)
