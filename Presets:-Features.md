@@ -8,9 +8,13 @@ Before you get started writing presets, you should have some awareness of what a
 
 Cave generator comes equipped with a number of world decorators that you can customize, mix, and match to create various effects underground. Here is a list of those features, what they do, and a few screenshots showing them off.
 
-### Conditions
-
 ### Tunnels
+
+This is the main generator used by the vanilla game to generate tunnels underground. Most of the values used by the original algorithm have been named and incorporated into the presets so that you can customize them.
+
+This algorithm works by generating a series of coordinates, each of which are several blocks apart. We call these "tunnel paths" in Cave Generator. For each chunk, the entirety of every nearby path is generated. If any path component intersects with the current chunk, a sphere is generated at that location. This chain of spheres produces the tunnels we see underground.
+
+You can change the shapes and sizes of these tunnels by messing with all sorts of angles and radii. More on that later.
 
 ### Caverns
 
@@ -31,6 +35,21 @@ Cave generator comes equipped with a number of world decorators that you can cus
 ### Ravines
 
 ### Rooms
+
+### Conditions
+
+At the root level of each preset, there are a series of conditions that determine when and where each preset can spawn. Here's what they are and what you can do with them.
+
+| Key                  | Function                                                            |
+| -------------------- | ------------------------------------------------------------------- |
+| `biomes`             | An **object** controlling which biomes this preset can spawn in.    |
+| `dimensions`         | An **array** controlling which dimensions this preset can spawn in. |
+| `biomeBlacklist`     | Determines whether the biome list is a blacklist.                   |
+| `dimensionBlacklist` | Determines whether the dimension list is a blacklist.               |
+| `minHeight`          | The minimum height bounds for this object.                          |
+| `maxHeight`          | The maximum height bounds for this object.                          |
+
+In a future version, these same settings will be available in each of the other objects, one level deep. Whatever value is placed at the root level will become the default for all of the other objects. The goal is to consolidate all of your presets into a single file, but this is not yet possible in 0.18. 
 
 ## Continue reading
 
