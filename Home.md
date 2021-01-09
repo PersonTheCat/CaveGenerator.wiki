@@ -39,7 +39,7 @@ If you can help me answer any of these questions or even setup a skeleton, that 
 ## More Info
 
 Here are some of the pages you might find useful in this guide:
-- [Initial setup](https://github.com/PersonTheCat/CaveGenerator/wiki/Initial-Setup)
+- [Initial setup (start here)](https://github.com/PersonTheCat/CaveGenerator/wiki/Initial-Setup)
 - [Enabling presets](https://github.com/PersonTheCat/CaveGenerator/wiki/Enabling-Presets)
 - [Presets: getting started](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started)
 - [Commands](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands)
