@@ -26,9 +26,15 @@ This algorithm works by checking each and every coordinate in the given height r
 
 ### Clusters
 
-The `clusters` generator is nothing more than a giant sphere generator that can generate sphere segments in one chunk at a time. These spheres may be stretched or skewed on any axis to create various effects. It can be used to cover your walls with different stone types or even as a makeshift blob generator by adding an optional `noise3D` block to determine which blocks actually get placed. It is able to place any block, including air. 
+The `clusters` generator is nothing more than a giant sphere generator that can generate sphere segments in one chunk at a time. These spheres may be stretched or skewed on any axis to create various effects. It can be used to cover your walls with different stone types or even as a makeshift blob generator by adding an optional `noise3D` block to determine which blocks actually get placed. It is able to place any block, including air.
+
+Note that `clusters` are the **very first feature** to generate underground. 
 
 ### Stone Layers
+
+The `stoneLayers` feature is used to place a series of noise-based layers of blocks underground. This looks great when using several similar layers across all of your biomes, but it is not very advanced and could use work. As always, if you are able to contribute, please create a PR or send me a message on [Discord](https://discord.gg/UNsXfvA) and let me know how you can help.
+
+These layers generate **immediately after clusters**.
 
 ### Large Stalactites
 
