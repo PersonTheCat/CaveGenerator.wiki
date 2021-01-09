@@ -13,4 +13,5 @@ You should be aware that **each preset will run its own generators**. This means
 ## Continue reading
 
 [Continue to using Hjson.](https://github.com/PersonTheCat/CaveGenerator/wiki/Using-Hjson)
+
 [Skip to writing presets.](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started)
