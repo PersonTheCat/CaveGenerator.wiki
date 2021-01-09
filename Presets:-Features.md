@@ -65,6 +65,8 @@ These layers generate **immediately after clusters**.
 
 ### Giant Pillars
 
+<img src="https://i.imgur.com/iMclDLn.jpeg" width=480 height=270 alt="Large stalactites"></img>
+
 ### Cave Blocks
 
 <img src="https://i.imgur.com/wAkvduG.png" width=480 height=270 alt="Large Stalactites"></img>
