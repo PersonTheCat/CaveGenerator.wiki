@@ -12,11 +12,11 @@ Cave generator comes equipped with a number of world decorators that you can cus
 
 The `tunnels` feature is the main generator used by the vanilla game to generate tunnels underground. Most of the values used by the original algorithm have been named and incorporated into the presets so that you can customize them.
 
-<img src="https://i.imgur.com/WkvidcS.png" width=960 height=520 alt="Tunnels on the world floor"></img>
+<img src="https://i.imgur.com/WkvidcS.png" width=480 height=270 alt="Tunnels on the world floor"></img>
 
 You can change the shapes and sizes of these tunnels by messing with all sorts of angles and radii. More on that later.
 
-<img src="https://i.imgur.com/AVVKFVS.jpeg" width=960 height=520 alt="Generating spirals"></img>
+<img src="https://i.imgur.com/AVVKFVS.jpeg" width=480 height=270 alt="Generating spirals"></img>
 
 This algorithm works by generating a series of coordinates, each of which are several blocks apart. We call these "tunnel paths" in Cave Generator. For each chunk, the entirety of every nearby path is generated. If any path component intersects with the current chunk, a sphere is generated at that location. This chain of spheres produces the tunnels we see underground.
 
