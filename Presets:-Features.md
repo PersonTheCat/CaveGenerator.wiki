@@ -25,13 +25,13 @@ This algorithm works by generating a series of coordinates, each of which are se
 The `caverns` generator is probably the most exciting part of Cave Generator. Each cavern generator includes a series of conditions and an array of `noise3D` blocks. More on those [later](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types). These noise settings give you full control over [FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) and a few extra features. 
 
 #### Simplex noise
-<img src="https://i.imgur.com/dYXFDkz.png" width=960 height=520 alt="Simplex generator"></img>
+<img src="https://i.imgur.com/dYXFDkz.png" width=480 height=270 alt="Simplex generator"></img>
 
 #### Cellular noise
-<img src="https://i.imgur.com/LwcgpD1.jpeg" width=960 height=520 alt="Cellular noise generator"></img>
+<img src="https://i.imgur.com/LwcgpD1.jpeg" width=480 height=270 alt="Cellular noise generator"></img>
 
 #### Ceiling noise
-<img src="https://i.imgur.com/38ie4Mz.png" width=960 height=520 alt="Ceiling noise avoids the surface"></img>
+<img src="https://i.imgur.com/38ie4Mz.png" width=480 height=270 alt="Ceiling noise avoids the surface"></img>
 
 Every `caverns` object is equipped with two `noise2D` blocks, under `ceiling` and `floor`, which are used for smoothly capping off all of your `noise3D` generators. For best performance, you should try to keep all of your caverns in **one single preset** to avoid redundant ceiling and floor controllers.
 
@@ -41,7 +41,7 @@ This algorithm works by checking each and every coordinate in the given height r
 
 The `clusters` generator is nothing more than a giant sphere generator that can generate sphere segments in one chunk at a time. These spheres may be stretched or skewed on any axis to create various effects. It can be used to cover your walls with different stone types or even as a makeshift blob generator by adding an optional `noise3D` block to determine which blocks actually get placed. It is able to place any block, including air.
 
-<img src="https://i.imgur.com/PkXDjBO.png" width=960 height=520 alt="Generic stone cluster"></img>
+<img src="https://i.imgur.com/PkXDjBO.png" width=480 height=270 alt="Generic stone cluster"></img>
 
 Note that `clusters` are the **very first feature** to generate underground. 
 
@@ -49,13 +49,13 @@ Note that `clusters` are the **very first feature** to generate underground.
 
 The `stoneLayers` feature is used to place a series of noise-based layers of blocks underground. This looks great when using several similar layers across all of your biomes, but it is not very advanced and could use work. As always, if you are able to contribute, please create a PR or send me a message on [Discord](https://discord.gg/UNsXfvA) and let me know how you can help.
 
-<img src="https://i.imgur.com/8V1S3IJ.png" width=960 height=520 alt="Stone layers"></img>
+<img src="https://i.imgur.com/8V1S3IJ.png" width=480 height=270 alt="Stone layers"></img>
 
 These layers generate **immediately after clusters**.
 
 ### Large Stalactites
 
-<img src="https://i.imgur.com/hvksQGb.jpeg" width=960 height=520 alt="Large Stalactites"></img>
+<img src="https://i.imgur.com/hvksQGb.jpeg" width=480 height=270 alt="Large Stalactites"></img>
 
 ### Giant Pillars
 
