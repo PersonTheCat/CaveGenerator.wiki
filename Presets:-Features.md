@@ -55,17 +55,29 @@ These layers generate **immediately after clusters**.
 
 ### Large Stalactites
 
-<img src="https://i.imgur.com/hvksQGb.jpeg" width=480 height=270 alt="Large Stalactites"></img>
+#### `wide` on 
+
+<img src="https://i.imgur.com/hvksQGb.jpeg" width=480 height=270 alt="Large stalactites (wide)"></img>
+
+#### `wide` off
+
+<img src="https://i.imgur.com/MVdzud7.png" width=480 height=270 alt="Large stalactites"></img>
 
 ### Giant Pillars
 
 ### Cave Blocks
 
+<img src="https://i.imgur.com/wAkvduG.png" width=480 height=270 alt="Large Stalactites"></img>
+
 ### Wall Decorators
 
 ### Structures
 
+<img src="https://i.imgur.com/f7uyvF9.jpeg" width=480 height=270 alt="Large Stalactites"></img>
+
 ### Ravines
+
+<img src="https://i.imgur.com/zYsCvVx.jpeg" width=480 height=270 alt="Large Stalactites"></img>
 
 ### Rooms
 
