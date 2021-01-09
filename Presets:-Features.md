@@ -33,3 +33,5 @@ Cave generator comes equipped with a number of world decorators that you can cus
 ### Rooms
 
 ## Continue reading
+
+[Continue to presets: getting started](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started)
