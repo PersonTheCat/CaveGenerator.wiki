@@ -60,7 +60,7 @@ description:
 
 ## Special cases
 
-Cave Generator does a few things differently that may be confusing to some users. These are mostly here for backwards compatibility, but they do help reduce the number of tokens you need to write your file, theoretically improving readability.
+Cave Generator does a few things differently that may be confusing to some users. Some of these features are mostly here for backwards compatibility, but they all help reduce the number of tokens you need to write in your file, theoretically improving readability.
 
 ### Arrays
 
