@@ -12,9 +12,11 @@ Cave generator comes equipped with a number of world decorators that you can cus
 
 The `tunnels` feature is the main generator used by the vanilla game to generate tunnels underground. Most of the values used by the original algorithm have been named and incorporated into the presets so that you can customize them.
 
+<img src="https://i.imgur.com/WkvidcS.png" width=960 height=520 alt="Tunnels on the world floor"></img>
+
 You can change the shapes and sizes of these tunnels by messing with all sorts of angles and radii. More on that later.
 
-<img src="https://i.imgur.com/AVVKFVS.jpeg" width=960 height=520 alt="Generating Spirals"></img>
+<img src="https://i.imgur.com/AVVKFVS.jpeg" width=960 height=520 alt="Generating spirals"></img>
 
 This algorithm works by generating a series of coordinates, each of which are several blocks apart. We call these "tunnel paths" in Cave Generator. For each chunk, the entirety of every nearby path is generated. If any path component intersects with the current chunk, a sphere is generated at that location. This chain of spheres produces the tunnels we see underground.
 
@@ -23,14 +25,17 @@ This algorithm works by generating a series of coordinates, each of which are se
 The `caverns` generator is probably the most exciting part of Cave Generator. Each cavern generator includes a series of conditions and an array of `noise3D` blocks. More on those [later](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types). These noise settings give you full control over [FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) and a few extra features. 
 
 #### Simplex noise
-<img src="https://i.imgur.com/dYXFDkz.png" width=960 height=520 alt="Simplex Generator"></img>
+<img src="https://i.imgur.com/dYXFDkz.png" width=960 height=520 alt="Simplex generator"></img>
 
 #### Cellular noise
-<img src="https://i.imgur.com/LwcgpD1.jpeg" width=960 height=520 alt="Simplex Generator"></img>
+<img src="https://i.imgur.com/LwcgpD1.jpeg" width=960 height=520 alt="Cellular noise generator"></img>
+
+#### Ceiling noise
+<img src="https://i.imgur.com/38ie4Mz.png" width=960 height=520 alt="Ceiling noise avoids the surface"></img>
 
 Every `caverns` object is equipped with two `noise2D` blocks, under `ceiling` and `floor`, which are used for smoothly capping off all of your `noise3D` generators. For best performance, you should try to keep all of your caverns in **one single preset** to avoid redundant ceiling and floor controllers.
 
-This algorithm works by checking each and every coordinate in the given height range against one of main noise generation algorithms. Take a look at [this page on FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) for a few extra details.\
+This algorithm works by checking each and every coordinate in the given height range against one of main noise generation algorithms. Take a look at [this page on FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) for a few extra details.
 
 ### Clusters
 
