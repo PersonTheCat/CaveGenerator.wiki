@@ -18,6 +18,8 @@ You can change the shapes and sizes of these tunnels by messing with all sorts o
 
 ### Caverns
 
+The cavern generator is probably the most exciting part of Cave Generator. Each cavern generator 
+
 ### Clusters
 
 ### Stone Layers
