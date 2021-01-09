@@ -1,6 +1,6 @@
 ## About this mod
 
-This mod is a passion project by a single, amateur developer (until recently). I am using it as a means to study game design, world generation, and support another pet project of mine, [Hjson](https://hjson.github.io/). I did not start the Hjson project, but I do actively maintain a branch of the [Hjson-java](https://github.com/PersonTheCat/hjson-java) library. It is also the inspiration for another (now abandoned) project of mine, [Test-Game](https://github.com/PersonTheCat/Test-Game).
+This mod is a passion project by a single, amateur developer. I am using it as a means to study game design, world generation, and support another pet project of mine, [Hjson](https://hjson.github.io/). I did not start the Hjson project, but I do actively maintain a branch of the [Hjson-java](https://github.com/PersonTheCat/hjson-java) library. It is also the inspiration for another (now abandoned) project of mine, [Test-Game](https://github.com/PersonTheCat/Test-Game).
 
 ## About me
 
