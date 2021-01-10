@@ -79,7 +79,6 @@ This is a local feature only and **will not affect other presets** or caves gene
 
 <img src="https://i.imgur.com/wAkvduG.png" width=480 height=270 alt="Large Stalactites"></img>
 
-
 #### Note:
 
 > In 0.19, you will be able to place your `caveBlocks` arrays directly inside of these carvers. The new variable system introduced in 0.18 is intended to facilitate this transition. **This not possible in 0.18.**
@@ -96,13 +95,23 @@ This feature is a local decorator for `tunnels`, `ravines`, `room`, and `caverns
 
 ### Structures
 
+The `structures` feature is designed for spawning a handful of **small** structures in the world. It is ideal for things like giant mushrooms and fossils. **It is not intended** for spawning structures at a high frequency and there is a soft limit of 32 x 32 blocks in size.
+
 <img src="https://i.imgur.com/f7uyvF9.jpeg" width=480 height=270 alt="Large Stalactites"></img>
 
 ### Ravines
 
+The `ravines` feature is a modified `tunnels` generator which spawns by default with a higher vertical scale and mutations to the sides. 
+
 <img src="https://i.imgur.com/zYsCvVx.jpeg" width=480 height=270 alt="Large Stalactites"></img>
 
 ### Rooms
+
+The `rooms` feature is a modified `tunnels` generator which only spawns a single tunnel segment, or sphere. It is placed at the intersection of every high density tunnel cluster, known as a **cave system**.
+
+#### Notes:
+
+> In 0.19 will be able to place one `rooms` object inside of each `tunnels` generator to customize which rooms those tunnels will generate. **This is not possible in 0.18**.
 
 ### Conditions
 
