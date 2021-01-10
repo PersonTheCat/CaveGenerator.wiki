@@ -118,7 +118,7 @@ At the root level of each preset, there are a series of conditions that determin
 | `maxHeight`          | The maximum height bounds for this object.                          |
 
 #### Note:
-> In 0.19, these same settings will be available in each of the other objects, one level deep. Whatever value is placed at the root level will become the default for all of the other objects. The goal is to consolidate all of your presets into a single file, but this is **not yet possible in 0.18**. 
+> In 0.19, these settings will be available in each of the other objects, one level deep. Whatever value is placed at the root level will become the default for all of the other objects. The goal is to consolidate all of your presets into a single file, but this is **not yet possible in 0.18**. 
 
 ## Continue reading
 
