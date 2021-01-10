@@ -8,7 +8,7 @@ This is the **primary source** of information about the mod and how you can get 
 
 Short answer: **a lot**. 
 
-<img src="https://i.imgur.com/a3drsgs.jpeg" width=960 height=520 alt="Underground Forest--Included Preset">
+<img src="https://i.imgur.com/a3drsgs.jpeg" style="max-width: 960px;" alt="Underground Forest--Included Preset">
 
 Check out [this gallery](https://imgur.com/gallery/3piJfKG) for screenshots showing off its different features.
 
