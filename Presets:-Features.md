@@ -111,7 +111,7 @@ The `rooms` feature is a modified `tunnels` generator which only spawns a single
 
 #### Notes:
 
-> In 0.19 will be able to place one `rooms` object inside of each `tunnels` generator to customize which rooms those tunnels will generate. **This is not possible in 0.18**.
+> In 0.19, you will be able to place one `rooms` object inside of each `tunnels` generator to customize which rooms those tunnels will generate. **This is not possible in 0.18**.
 
 ### Conditions
 
