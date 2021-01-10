@@ -25,7 +25,7 @@ This algorithm works by generating a series of coordinates, each of which are se
 The `caverns` generator is probably the most exciting part of Cave Generator. Each cavern generator includes a series of conditions and an array of `noise3D` blocks. More on those [later](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types). These noise settings give you full control over [FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise) and a few extra features. 
 
 #### Simplex noise
-<img src="https://i.imgur.com/dYXFDkz.png" width=480 height=270 alt="Simplex generator"></img>
+<img src="https://i.imgur.com/dYXFDkz.png" width=480 alt="Simplex generator"></img>
 
 #### Cellular noise
 <img src="https://i.imgur.com/LwcgpD1.jpeg" width=480 alt="Cellular noise generator"></img>
