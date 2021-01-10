@@ -82,7 +82,7 @@ This is a local feature only and **will not affect other presets** or caves gene
 
 #### Note:
 
-> In 0.19, you will be able to place your `caveBlocks` arrays directly inside of these carvers. The new variable system introduced in 0.18 is intended to facilitate this transition. **This not not possible in 0.18.**
+> In 0.19, you will be able to place your `caveBlocks` arrays directly inside of these carvers. The new variable system introduced in 0.18 is intended to facilitate this transition. **This not possible in 0.18.**
 
 ### Wall Decorators
 
@@ -92,7 +92,7 @@ This feature is a local decorator for `tunnels`, `ravines`, `room`, and `caverns
 
 #### Note:
 
-> In 0.19, you will be able to place your `wallDecorators` arrays directly inside of these carvers. The new variable system introduced in 0.18 is intended to facilitate this transition. **This not not possible in 0.18.**
+> In 0.19, you will be able to place your `wallDecorators` arrays directly inside of these carvers. The new variable system introduced in 0.18 is intended to facilitate this transition. **This not possible in 0.18.**
 
 ### Structures
 
