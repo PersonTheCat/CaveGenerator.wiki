@@ -1,1 +1,71 @@
-Stub
+## Create a file
+
+The first thing to do is create a new file an extend it with either `.cave` or `.hjson` *or* `.json` if you want to use the regular JSON syntax. That's it! This is just a regular text file that you can open with any text editor, e.g. Notepad, Notepad++, Sublime, or use the [official linter](https://hjson.github.io/try.html) online for the best syntax highlighting available.
+
+## Your new preset
+
+The first thing you should know about these presets is that **most fields are optional** and almost nothing is required. Until you define these values, here is what your empty preset technically looks like right now:
+```
+enabled: true
+biomes: {}
+dimensions: [ 0 ]
+biomeBlacklist: false
+dimensionBlacklist: false
+replaceableBlocks: [ "stone", "dirt" ]
+replaceDecorators: true
+caveBlocks: []
+wallDecorators: []
+rooms: { "scale": 0 }
+tunnels: []
+ravines: []
+caverns: { "enabled": false }
+structures: []
+clusters: []
+stoneLayers: []
+largeStalactites: []
+largeStalagmites: []
+giantPillars: []
+```
+All of these settings are designed to either have no functionality or simulate having no functionality. This is intended to give you less to worry about when writing presets so that you don't have to manually specify which features you do and do not want.
+
+## Adding features
+
+For the same reason, adding new objects into some of these arrays with no values will provide you with default implementations of them.
+
+Here's a really simple sample of how you can add some basic tunnels to your preset:
+```
+tunnels: [{}]
+```
+You may also want to explicitly clarify that your preset is enabled and make it easier to disable in the future.
+```
+enabled: true
+tunnels: [{}]
+```
+
+## Adding decorations
+
+You can then fill your tunnels with water by adding a `caveBlock` to whichever height you want.
+```
+enabled: true
+tunnels: [{}]
+caveBlocks: [
+  {
+    states: [ "water" ]
+    maxHeight: 63
+  }
+]
+```
+
+## Keeping your presets neat
+
+You can reduce the number of lines in your file by compressing single element arrays into objects, like this:
+```
+enabled: true
+tunnels: {}
+caveBlocks: {
+  states: water
+  maxHeight: 63
+}
+```
+
+#
