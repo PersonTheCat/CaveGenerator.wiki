@@ -36,7 +36,7 @@ I would *love* to update this mod to 1.16 (and especially 1.17), but this will t
 If you can help me answer any of these questions or even setup a skeleton, that would be extraordinarily helpful. Please message me on [Discord](https://discord.gg/UNsXfvA) or 
 [create a PR](https://github.com/PersonTheCat/CaveGenerator/compare) and let me know how you can help. Thanks!
 
-## More Info
+## Continue reading
 
 Here are some of the pages you might find useful in this guide:
 - [Initial setup (start here)](https://github.com/PersonTheCat/CaveGenerator/wiki/Initial-Setup)
