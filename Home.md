@@ -28,7 +28,7 @@ Due to lack of availability, this mod generally goes through intermittent develo
 
 ## A note about future development:
 
-I would *love* to update this mod to 1.16 (and especially 1.17), but this will take an enormous amount of time (several months - 1 year). Caves are a lot different since 1.13. Here's what I would need to get that going:
+I would *love* to update this mod to 1.16 (and especially 1.17), but this will take an enormous amount of time (several months - a year). Caves are a lot different since 1.13. Here's what I would need to get that going:
 - **Research** into how the new tunnel generation algorithm works
 - Information about which **fields** it uses and which ones could feasibly be customized, and
 - How to **register** the new generator as a `WorldCarver`, replacing the old one.
