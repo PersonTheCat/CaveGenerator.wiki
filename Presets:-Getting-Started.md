@@ -32,7 +32,7 @@ All of these settings are designed to either have no functionality or simulate h
 
 For the same reason, adding new objects into some of these arrays with no values will provide you with default implementations of them.
 
-Here's a really simple sample of how you can add some basic tunnels to your preset:
+Here's a really simple example of how you can add some basic tunnels to your preset:
 ```
 tunnels: [{}]
 ```
