@@ -28,7 +28,7 @@ We'll discuss how these [imports](https://github.com/PersonTheCat/CaveGenerator/
 
 ## Working with minimal entities
 
-The last page showed how you can set up a very simple `tunnels` generator. This object requires no fields because what it spawns comes from `caveBlocks`, which if empty yields `air`. Many of the other features require that some sort of `state` be defined in order to work, as **they cannot work without it*. Here's an example object containing the most basic form of each object that you can define.
+The last page showed how you can set up a very simple `tunnels` generator. This object requires no fields because what it spawns comes from `caveBlocks`, which if empty yields `air`. Many of the other features require that some sort of `state` be defined in order to work, as **they cannot work without it**. Here's an example object containing the most basic form of each object that you can define.
 ```
 caveBlocks: [
   {
