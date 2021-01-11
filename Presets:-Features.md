@@ -109,7 +109,7 @@ The `ravines` feature is a modified `tunnels` generator which spawns by default 
 
 The `rooms` feature is a modified `tunnels` generator which only spawns a single tunnel segment, or sphere. It is placed at the intersection of every high density tunnel cluster, known as a **cave system**.
 
-#### Notes:
+#### Note:
 
 > In 0.19, you will be able to place one `rooms` object inside of each `tunnels` generator to customize which rooms those tunnels will generate. **This is not possible in 0.18**.
 
