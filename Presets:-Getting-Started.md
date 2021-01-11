@@ -70,4 +70,4 @@ caveBlocks: {
 
 ## Continue reading
 
-[Continue to presets: continued]()
+[Continue to presets: continued](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Continued)
