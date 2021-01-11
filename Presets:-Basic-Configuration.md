@@ -83,3 +83,7 @@ giantPillars: [
   }
 ]
 ```
+
+## Continue reading
+
+[Continue to commands.](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands)
