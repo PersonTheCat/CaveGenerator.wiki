@@ -6,7 +6,7 @@ This is the **primary source** of information about the mod and how you can get 
 
 ## What can it do?
 
-Short answer: **a lot**. 
+Short answer: *a lot*. 
 
 <img src="https://i.imgur.com/a3drsgs.jpeg" style="max-width: 960px;" alt="Underground Forest--Included Preset">
 
