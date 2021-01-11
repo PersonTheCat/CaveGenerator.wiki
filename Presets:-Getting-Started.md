@@ -56,7 +56,7 @@ caveBlocks: [
 ]
 ```
 
-## Keeping your presets neat
+## Keeping your preset neat
 
 You can reduce the number of lines in your file by compressing single element arrays into objects, like this:
 ```
