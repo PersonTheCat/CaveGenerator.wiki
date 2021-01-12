@@ -65,7 +65,7 @@ caverns: {
 ```
 This preset is configured to spawn caverns at least 3 coordinates *below* or 3 coordinates *above* y=10 (`minHeight` + `floor`). It is also configured to spawn at *most* 5 or 10 coordinates *below* y=50 **or the surface**, whichever is lower (`maxHeight` + `ceiling`). 
 
-In 1.12 (the only version, for now), CaveGenerator has implemented `HeightMapLocator` to reconstruct the heightmap of the surface terrain in order to ensure that caverns are always below the surface, provided `ceiling.noise2D.minVal` **and** `maxVal` are both negative.
+In 1.12 (the only version, for now), CaveGenerator has implemented `HeightMapLocator` to reconstruct the heightmap of the surface terrain in order to ensure that caverns are always below the surface, provided `ceiling.noise2D.minVal` **and** `maxVal` are **both negative**.
 
 ## Working with 3-dimensional noise
 
