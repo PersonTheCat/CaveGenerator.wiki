@@ -34,7 +34,7 @@ It might be tempting to assume that 2-dimensional noise only matters in 2-dimens
 
 As the name implies, 2-dimensional noise generation is a function of two coordinates: `x` and `z`. This function accepts the two coordinates and produces a 3rd value via random number generation (RNG). Most terrain generators treat this value as `y`. 
 
-The most common use case for this in terrain generation is to produce **heightmaps**. Take a look at this image from Wikipedia:
+The most common use case for this in terrain generation is to produce **heightmaps**. Take a look at this image from [Wikipedia](https://en.wikipedia.org/wiki/Heightmap):
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Heightmap_rendered.png" width=400 alt="Heightmap demo"></img>
 
