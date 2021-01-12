@@ -26,6 +26,14 @@ caverns: {
 ```
 These settings will spawn your caverns between y=10 and y=50. Remember that `caverns` is a global feature by default, so your `biomes` configuration will be ignored here.
 
+There is a more advanced way to control the range of these `min` and `max` height values, which is by defining noise parameters in `ceiling` and `floor`. Before we can do that, we need to explore a kind of object you'll see defined all over the presets: `noise2D`. 
+
+## Working with 2-dimensional noise
+
+It might be tempting to assume that 2-dimensional noise only matters in 2-dimensional space, but this is only partly true. That's because the **input** to this generator works in two dimensions, but the **output is 3-dimensional**. How does this work?
+
+As the name implies, 2-dimensional noise generation is a function of two coordinates: `x` and `z`. This function works by supplying the coordinates into one of many various algorithms which will produce a 3rd value via random number generation (RNG). Most terrain generators treat this value as `y`. 
+
 ## Continue reading
 
 [Continue to FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise)
