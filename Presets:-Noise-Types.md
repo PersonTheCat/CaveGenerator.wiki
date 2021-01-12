@@ -4,7 +4,7 @@ Now that you've got some basic features setup in your preset, let's dive into on
 
 ## Working with caverns
 
-Cavern generation is Cave Generator's single most flexible and robust feature. In a similar vein, it is controlled much more carefully than most of the other generators. For this reason, it works a bit differently. 
+Cavern generation is Cave Generator's single most flexible and robust feature. However, it is controlled much more carefully than most of the other generators. For this reason, it works a bit differently. 
 
 Just Like `tunnels` and `ravines`, it is possible to include multiple cavern generators inside of your presets, but the conditions under which they spawn are defined in their own, singular section. 
 
