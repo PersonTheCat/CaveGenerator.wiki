@@ -43,8 +43,33 @@ This image shows the kind of plane that is often produced by 2-dimensional noise
 ## Back to Cave Generator
 
 Let's look at adding a couple of noise blocks to smooth out the ceiling and floor of our caverns.
+```
+enabled: true
+caverns: {
+  enabled: true
+  minHeight: 10
+  maxHeight: 50
+  floor: {
+    noise2D: {
+      minVal: -3
+      maxVal: 3
+    }
+  }
+  ceiling: {
+    noise2D: {
+      minVal: -10
+      maxVal: -5
+    }
+  }
+}
+```
+This preset is configured to spawn caverns at least 3 coordinates *below* and as high as 3 coordinates *above* y=10 (`minHeight` + `floor`). It is also configured to spawn at *most* 5 or 10 coordinates *below* y=50 **or the surface**, whichever is lower (`maxHeight` + `ceiling`). 
 
+In 1.12 (the only version, for now), CaveGenerator has implemented `HeightMapLocator` to reconstruct the heightmap of the surface terrain in order to ensure that caverns always below the surface, provided `ceiling.noise2D.minVal` **and** `maxVal` are both negative.
 
+## Working with 3-dimensional noise
+
+Your new caverns objects 
 
 ## Continue reading
 
