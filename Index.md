@@ -52,6 +52,18 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
   - [Merging vanilla features](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#merging-vanilla-features)
   - [Working with minimal entities](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#working-with-minimal-entities)
 * [Commands](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands)
+  - [More info](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#more-info)
+    * [Cave list](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-list)
+    * [Cave test](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-test)
+    * [Cave reload](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-reload)
+    * [Cave new](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-new)
+    * [Cave enable](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-enable)
+    * [Cave disable](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-disable)
+    * [Cave tojson](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-tojson)
+    * [Cave tohjson](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-tohjson)
+    * [Cave expand](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-expand)
+    * [Cave compress](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-compress)
+    * [Cave combine](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-combine)
 
 ## Continue reading
 
