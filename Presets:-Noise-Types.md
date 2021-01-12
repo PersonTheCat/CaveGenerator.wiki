@@ -32,7 +32,19 @@ There is a more advanced way to control the range of these `min` and `max` heigh
 
 It might be tempting to assume that 2-dimensional noise only matters in 2-dimensional space, but this is only partly true. That's because the **input** to this generator works in two dimensions, but the **output is 3-dimensional**. How does this work?
 
-As the name implies, 2-dimensional noise generation is a function of two coordinates: `x` and `z`. This function works by supplying the coordinates into one of many various algorithms which will produce a 3rd value via random number generation (RNG). Most terrain generators treat this value as `y`. 
+As the name implies, 2-dimensional noise generation is a function of two coordinates: `x` and `z`. This function accepts the two coordinates and produces a 3rd value via random number generation (RNG). Most terrain generators treat this value as `y`. 
+
+The most common use case for this in terrain generation is to produce **heightmaps**. Take a look at this image from Wikipedia:
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Heightmap_rendered.png" width=400 alt="Heightmap demo"></img>
+
+This image shows the kind of plane that is often produced by 2-dimensional noise generation. The values produced by the generator are essentially random, but we can smooth them out by taking samples and stretching them together using some kind of **linear** or **waveform interpolation**. How all of this works mathematically is not important, but the concepts behind it can be useful for understanding why some fields are given certain names.
+
+## Back to Cave Generator
+
+Let's look at adding a couple of noise blocks to smooth out the ceiling and floor of our caverns.
+
+
 
 ## Continue reading
 
