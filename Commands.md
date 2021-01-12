@@ -84,3 +84,5 @@ Here's a more practical example copying a `tunnels` object from one preset, `dem
 ```
 After running this command, `into.cave` will have the same `tunnels` object as `demo.cave`. 
  
+#### Note
+> In all of the above examples, the argument `<name>` can be written either *with* or *without* the file extension. It will always refer to one of the presets inside of `config/cavegenerator/presets`.
