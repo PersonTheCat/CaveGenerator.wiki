@@ -82,7 +82,7 @@ Here's a more practical example copying a `tunnels` object from one preset, `dem
 ```
 /cave combine demo.tunnels into
 ```
-After running this command, `into.cave` will have the same `tunnels` object as `demo.cave`. 
+After running this command, `into.cave` will have the same `tunnels` object as `demo.cave`. Note that `/cave combine` is able to copy values **multiple levels deep** between presets, but it will always be placed in the equivalent location.
  
 ## Note
 
