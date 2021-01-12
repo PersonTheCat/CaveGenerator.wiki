@@ -69,7 +69,46 @@ In 1.12 (the only version, for now), CaveGenerator has implemented `HeightMapLoc
 
 ## Working with 3-dimensional noise
 
-Your new caverns objects 
+The magic behind the `caverns` generator is 3-dimensional noise. 3-dimensional noise is just like 2-dimensional noise (in 3D, of course), but because we're operating in 3-dimensional space, we have to treat the output value a little differently. 
+
+We can generate cavern-like **blobs** and pseudo tunnels by supplying 3 coordinates to a noise generator and then selecting values based on a **threshold**. We also do this with `noise2D` to determine placement of some objects, such as `largeStlactites`. 
+
+#### Note
+> Any time we work with noise thresholds in Cave Generator, we can introduce another field: `scale`, which will produce a threshold for you from a value of 0 to 1. This only happens when we're using it to determine a single value at any given coordinate pair or triple. 
+
+## Making caverns from noise
+
+Take a look at this preset which customizes the `frequency` of caverns. Frequency controls the distance between peaks on the waveform values produced by the generator, in other words: how large **and** far apart your caverns are. Be careful: this value is **very sensitive**.
+```
+enabled: true
+caverns: {
+  enabled: true
+  minHeight: 10
+  maxHeight: 50
+  floor: {
+    noise2D: {
+      minVal: -3
+      maxVal: 3
+    }
+  }
+  ceiling: {
+    noise2D: {
+      minVal: -10
+      maxVal: -5
+    }
+  }
+  noise3D: [
+    {
+      frequency: 0.02
+    }
+  ]
+}
+```
+And that's it! We'll look at some of of the other values you can use to customize the shapes and sizes of your caverns on the next page.
+
+#### Note
+
+> `caverns.noise3D` is the **only time** your noise blocks can ever be treated as arrays.
 
 ## Continue reading
 
