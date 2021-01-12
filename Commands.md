@@ -86,7 +86,7 @@ After running this command, `into.cave` will have the same `tunnels` object as `
  
 ## Note
 
-In all of the above examples, the argument `<name>` can be written either *with* or *without* the file extension. It will always refer to one of the presets inside of `config/cavegenerator/presets`.
+In all of the examples above, the argument `<name>` can be written either *with* or *without* the file extension. It will always refer to one of the presets inside of `config/cavegenerator/presets`.
 
 ## Continue reading
 
