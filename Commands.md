@@ -65,7 +65,7 @@ Running `/cave expand <name>` will write the expanded form of `/presets/<name>` 
 
 ### `/cave compress`
 
-Running `/cave compress <name>` will write `/presets/<name>` as `/generated/<name>.json` with no formatting applied, thus leaving it relatively compressed. In a future version, I am expecting other compressions to be applied, as well.
+Running `/cave compress <name>` will write `/presets/<name>` as `/generated/<name>.json` with no formatting applied, thus leaving it relatively compressed. Arrays with single values will also be stripped and converted into regular values. I am expecting other compressions to be applied in future versions, as well.
 
 ### `/cave combine`
 
