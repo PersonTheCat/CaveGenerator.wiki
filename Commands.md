@@ -97,7 +97,7 @@ In all of the examples above, the argument `<name>` can be written either *with*
 
 Cave Generator lets you run multiple subcommands together using the `&&` operator. 
 
-Here's a helpful example that will reload all of your presets and jump you immediately into new chunks to see your changes in effect:
+Here's a helpful example that will reload all of your presets and jump you immediately into new chunks so you can see your changes in effect:
 ```
 /cave reload && jump
 ```
