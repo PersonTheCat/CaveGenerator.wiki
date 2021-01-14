@@ -93,6 +93,15 @@ After running this command, `into.cave` will have the same `tunnels` object as `
 
 In all of the examples above, the argument `<name>` can be written either *with* or *without* the file extension. It will always refer to one of the presets inside of `config/cavegenerator/presets`.
 
+## Running multiple commands
+
+Cave Generator lets you run multiple subcommands together using the `&&` operator. 
+
+Here's a helpful example that will reload all of your presets and jump you immediately into new chunks to see your changes in effect:
+```
+/cave reload && jump
+```
+
 ## Continue reading
 
 [Continue to presets: noise types](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types)
