@@ -7,6 +7,7 @@ Cave Generator comes with a number of commands designed to facilitate the proces
 | `/cave list`                   | Lists all caves with buttons to enable or disable them.       |
 | `/cave test`                   | Puts you in spectator mode and applies night vision.          |
 | `/cave reload`                 | Reloads your presets **immediately**.                         |
+| `/cave jump`                   | Teleports the player 1,000 blocks in each direction.          |
 | `/cave new <name>`             | Generates an empty preset named `<name>`                      |
 | `/cave enable <name>`          | Enables `/presets/<name>`.                                    |
 | `/cave disable <name>`         | Disables `/presets/<name>`.                                   |
@@ -29,6 +30,10 @@ Running `/cave test` will change your game mode to spectator mode and apply nigh
 ### `/cave reload`
 
 Running `/cave reload` will reload all of the presets in your preset directory and apply changes **immediately**. Remember that Cave Generator does not do retroactive generation, so current chunks will not be affected. You will see changes upon exploring into new chunks.
+
+### `/cave jump`
+
+Running `/cave jump` will teleport the player 1,000 blocks in each direction. This is useful for exploring out into new caves to see the changes you made in effect.
 
 ### `/cave new`
 
