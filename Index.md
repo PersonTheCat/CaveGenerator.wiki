@@ -65,6 +65,7 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
     * [Cave expand](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-expand)
     * [Cave compress](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-compress)
     * [Cave combine](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-combine)
+  - [Running multiple commands](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#running-multiple-commands)
 * [Presets: Noise Types](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types)
   - [Working with caverns](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types#working-with-caverns)
   - [Working with 2-dimensional noise](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types#working-with-2-dimensional-noise)
