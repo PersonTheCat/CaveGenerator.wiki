@@ -56,6 +56,7 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
     * [Cave list](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-list)
     * [Cave test](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-test)
     * [Cave reload](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-reload)
+    * [Cave jump](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-jump)
     * [Cave new](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-new)
     * [Cave enable](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-enable)
     * [Cave disable](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#cave-disable)
