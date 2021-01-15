@@ -28,7 +28,7 @@ We'll discuss how these [imports](https://github.com/PersonTheCat/CaveGenerator/
 
 ## Keeping it simple
 
-This variable, `VANILLA`, is **the only global variable**. This means that you do not need to import it if you want to save time. It is clear enough where `VANILLA` is coming from when not imported because it is used in so many presets. However, if you would like to import **any other variable**, you will need to import it manually.
+This variable, `VANILLA`, is the only **global variable**. This means that you do not need to import it if you want to save time. It is clear enough where `VANILLA` is coming from when not imported because it is used in so many presets. However, if you would like to import **any other variable**, you will need to import it manually.
 
 It is perfectly acceptable to just write this line at the top of your file to import all of the vanilla settings:
 ```
