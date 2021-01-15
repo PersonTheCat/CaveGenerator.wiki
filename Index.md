@@ -50,6 +50,7 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
 * [Presets: Basic Configuration](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration)
   - [Moving on](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#moving-on)
   - [Merging vanilla features](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#merging-vanilla-features)
+  - [Keeping it simple](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#keeping-it-simple)
   - [Working with minimal entities](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#working-with-minimal-entities)
 * [Commands](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands)
   - [More info](https://github.com/PersonTheCat/CaveGenerator/wiki/Commands#more-info)
