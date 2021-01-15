@@ -26,6 +26,15 @@ We'll discuss how these [imports](https://github.com/PersonTheCat/CaveGenerator/
 ### Note:
 > Because `imports` is an array with only one element, you *can* write it in shorthand, like this: `imports: defaults.cave`. The merge statement, `$VANILLA: ALL`, is also technically an array, but it is collapsed here to help clarify its purpose; we are *not* specifying which values to merge.
 
+## Keeping it simple
+
+This variable, `VANILLA`, is **the only global variable**. This means that you do not need to import it if you want to save time. It is clear enough where `VANILLA` is coming from when not imported because it is used in so many presets. However, if you would like to import **any other variable**, you will need to import it manually.
+
+It is perfectly acceptable to just write this line at the top of your file to import all of the vanilla settings:
+```
+$VANILLA: ALL
+```
+
 ## Working with minimal entities
 
 The last page showed how you can set up a very simple `tunnels` generator. This object requires no fields because what it spawns comes from `caveBlocks`, which if empty yields `air`. Many of the other features require that some sort of `state` be defined in order to work, as **they cannot work without it**. Here's an example object containing the most basic form of each object that you can define.
