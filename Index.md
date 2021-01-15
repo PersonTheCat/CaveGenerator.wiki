@@ -72,6 +72,11 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
   - [Back to Cave Generator](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types#back-to-cave-generator)
   - [Working with 3-dimensional noise](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types#working-with-3-dimensional-noise)
   - [Making caverns from noise](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types#making-caverns-from-noise)
+* [FastNoise](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise)
+  - [Previewing your caves](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#previewing-your-caves)
+  - [Using FastNoise in Cave Generator](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#using-fastnoise-in-cave-generator)
+  - [2-dimensional noise settings](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#2-dimensional-noise-settings)
+  - [3-dimensional noise settings](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#3-dimensional-noise-settings)
 
 ## Continue reading
 
