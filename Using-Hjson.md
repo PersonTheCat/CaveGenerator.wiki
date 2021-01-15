@@ -117,7 +117,7 @@ card: {
 You would write this:
 ```
 colors: [ "RED", "GREEN", "BLUE" ]
-card: { "type": "VISA", "number": "Nice try, Satan." }
+card: { type: "VISA", number: "Nice try, Satan." }
 ```
 
 ## Using regular JSON
