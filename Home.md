@@ -16,7 +16,7 @@ Check out [this gallery](https://imgur.com/gallery/3piJfKG) for screenshots show
 
 This mod works by creating any number of **preset files** which are loaded independently of your world settings. Presets are written in [Hjson](https://hjson.github.io/), which is just like regular JSON with relaxed syntax requirements. There are some additional rules, but ultimately, they are just settings files. There are a *lot* of settings.
 
-Don't want to create presets? That's no problem. Cave Generator comes bundled with 14 different presets. All you need to do is copy them into the correct folder and enable whichever ones you want by running an interactive command: `/cave list`. Be aware that the included presets will all run **simultaneously** if they are enabled at the same time. This will produce a *lot* of caves. So many, in fact, that you may not see much underground, but you will take a performance hit. **I recommend starting with one at a time**.
+Don't want to create presets? That's no problem. Cave Generator comes bundled with 15 different presets. All you need to do is copy them into the correct folder and enable whichever ones you want by running an interactive command: `/cave list`. Be aware that the included presets will all run **simultaneously** if they are enabled at the same time. This will produce a *lot* of caves. So many, in fact, that you may not see much underground, but you will take a performance hit. **I recommend starting with one at a time**.
 
 ## Community
 
