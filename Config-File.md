@@ -8,6 +8,7 @@ The config file in Cave Generator only contains a few fields. This table shows y
 | `otherGeneratorsEnabled`     | `false` | Whether to store and attempt to run one other mod's cave generator *before* this mod. |
 | `strictPresets`              | `true`  | Whether the game is allowed to crash when detecting invalid settings in your presets. |
 | `forceEnableCavernBiomes`    | `false` | Whether to enable the experimental feature of restricting `caverns` objects by biome. |
+| `heightMapDims`              | `< 0 >` | A list of dimensions in which to run `HeightMapLocator`.                              |
 
 ## More details
 
@@ -26,6 +27,10 @@ Most preset features can be restricted to specific biomes. However, `caverns` *c
 There is an intended solution for stopping your `caverns` from generating in some biomes. Create a new `clusters` object which contains a `noise3D` and set `clusters[i].state` to `air`. Clusters *do* support biome restrictions and will produce smoother walls as well as improve performance when using multiple generators.
 
 An even better solution would be to add a real blob generator to the mod. I currently do not have time to research how such a generator would be implemented. Please submit a PR or contact me on Discord if you do.
+
+### `heightMapDims`
+
+This is a list of dimensions in which to run `HeightMapLocator`, which is used to avoid spawning caverns into surface water. You should only enable this in any dimension that spawns regular oceans and rivers.
 
 ## Continue reading
 [Continue to Enabling Presets.](https://github.com/PersonTheCat/CaveGenerator/wiki/Enabling-Presets)
