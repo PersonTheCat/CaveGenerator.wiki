@@ -70,4 +70,4 @@ caveBlocks: {
 
 ## Continue reading
 
-[Continue to presets: basic configuration](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration)
+[Continue to presets: understanding tunnels](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels)
