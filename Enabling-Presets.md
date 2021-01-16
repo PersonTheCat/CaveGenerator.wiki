@@ -1,6 +1,6 @@
 ## How it works
 
-Whether a preset is *enabled* depends on the settings inside of it, **not your world settings or world type**. Preset fields will be discussed on a future page <Todo: link me>.
+Whether a preset is *enabled* depends on the settings inside of it, **not your world settings or world type**. Preset fields will be discussed on a [future page](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started).
 
 ## Using commands
 
