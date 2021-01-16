@@ -1,6 +1,6 @@
 ## Moving on
 
-On the last page, you learned how to set up the most basic tunnel generator you can. Now we're going to examine some of the other fields inside of `tunnels`, as well as how the object relates to `ravines` and `rooms`. 
+On the [last page](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started), you learned how to set up the most basic tunnel generator you can. Now we're going to examine some of the other fields inside of `tunnels`, as well as how the object relates to `ravines` and `rooms`. 
 
 ## A deeper look at tunnels
 
