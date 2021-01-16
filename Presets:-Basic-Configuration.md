@@ -11,7 +11,9 @@ Here's how you can **merge** all of the fields `VANILLA` into your current prese
 $VANILLA: ALL
 ```
 
-This statement can be read as `merge ALL fields from VANILLA`. It will place every key-value pair inside of the variable at this level, including `dimensions`, `tunnels`, `ravines`, and more. This variable is stored inside of `imports/defaults.cave` and **can be edited** to apply changes to every preset that depends on it. 
+This statement can be read as `merge ALL fields from VANILLA`. It will place every key-value pair inside of the variable at this level, including `dimensions`, `tunnels`, `ravines`, and more. 
+
+This variable is stored inside of `imports/defaults.cave` and **can be edited** to apply changes to every preset that depends on it. 
 
 ## A quick look at variables
 
