@@ -111,4 +111,4 @@ Try them out and see what you can produce!
 
 ## Continue reading
 
-[Continue to presets: advanced decorations]()
+[Continue to presets: advanced decorations](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Advanced-Decorations)
