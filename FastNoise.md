@@ -67,3 +67,68 @@ This table outlines all of the settings found in `noise3D`. There is much less a
 #### Note
 
 > All of these values have defaults, but most objects that use them have overrides to produce better effects. <Todo: link me>
+
+## Special types
+
+Here's a list of each *special type* from FastNoise and Cave Generator along with every possible value it can have. These are **not case sensitive**.
+
+### Noise types
+
+These are the possible values you can write for `type` and `cellularLookup`.
+
+* `Value`
+* `ValueFractal`
+* `Perlin`
+* `PerlinFractal`
+* `Simplex`
+* `SimplexFractal`
+* `Cellular`
+* `WhiteNoise`
+* `Cubic`
+* `CubicFractal` 
+
+### Interpolation types
+
+These are the possible values you can write for `interp`. 
+
+* `Linear`
+* `Hermite`
+* `Quintic`
+
+### Fractal types
+
+These are the possible values you can write for `fractal`.
+
+* `FBM`
+* `Billow`
+* `RigidMulti`
+
+### Distance functions
+
+These are the possible values you can write for `distFunc`.
+
+* `Euclidian`
+* `Manhattan`
+* `Natural`
+
+### Cellular return types
+
+These are the possible values you can write for `returnType`.
+
+* `CellValue`
+* `NoiseLookup`
+* `Distance`
+* `Distance2`
+* `Distance2Add`
+* `Distance2Sub`
+* `Distance2Mul`
+* `Distance2Div`
+* `Distance3`
+* `Distance3Add`
+* `Distance3Sub`
+* `Distance3Mul`
+* `Distance3Div`
+
+## Continue reading
+
+[Continue to presets: advanced decorations]()
