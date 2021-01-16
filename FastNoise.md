@@ -131,4 +131,4 @@ These are the possible values you can write for `returnType`.
 
 ## Continue reading
 
-[Continue to presets: advanced decorations]()
+[Continue to presets: advanced decorations](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Advanced-Decorations)
