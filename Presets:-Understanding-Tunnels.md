@@ -8,7 +8,7 @@ The `tunnels` object has a *lot* of settings that you can use to configure the s
 
 Before we dive into this, you should have some awareness of how the algorithm works. Remember from a [previous page](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Features#tunnels) that Minecraft tunnels are essentially a **chain of spheres**. When the generator determines where to place new tunnels in each chunk, it makes the choice of whether to spawn these tunnels alone or as part of a **cave system**. We have a key for controlling this, known as `systemChance`. 
 
-This generator has a 1% chance of spawning a new **system** in any given chunk, this is far lower than the default value of 25%, or `0.25`. 
+This generator has a 1% chance of spawning a new **system** in any given chunk, which is far lower than the default value of 25%, or `0.25`. 
 ```
 tunnels: {
   systemChance: 0.01
