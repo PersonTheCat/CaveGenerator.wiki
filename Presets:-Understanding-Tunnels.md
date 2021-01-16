@@ -47,4 +47,4 @@ tunnels: {
 
 ## Continue reading
 
-[Continue to commands]()
+[Continue to presets: basic configuration](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration)
