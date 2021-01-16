@@ -132,4 +132,4 @@ And that's it! Yes, I know, that didn't make much sense. These values were mappe
 
 ## Help needed
 
-I am aware that these values are *very** confusing. In the near future, I would like to completely remove all **scalable floats**. What I need first is an alternate syntax which can be **easily converted** from the original syntax. I will handle converting old presets to the new syntax, but all of the values must match up **almost exactly** for this to work. Send me your examples on Discord or open a new issue here and help me improve this mod. Thanks in advance!
+I am aware that these values are *very* confusing. In the near future, I would like to completely remove all **scalable floats**. What I need first is an alternate syntax which can be **easily converted** from the original syntax. I will handle converting old presets to the new syntax, but all of the values must match up **almost exactly** for this to work. Send me your examples on Discord or open a new issue here and help me improve this mod. Thanks in advance!
