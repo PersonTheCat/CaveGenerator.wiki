@@ -4,36 +4,38 @@ Now that you've got some basic features up and running, let's look at some more 
 
 ## Merging vanilla features
 
-One common way to setup your presets is to treat them as overrides for a vanilla-style generator. Cave Generator comes with all of the vanilla settings in a reusable **import file** called `imports/defaults.cave`.
+One common way to setup your presets is to treat them as overrides for a vanilla-style generator. Cave Generator provides an implicit global **variable** called `VANILLA`, which stores all of the default values in a reusable format. 
 
-You can bring these fields into your variables by **importing** the file, like so.
+Here's how you can **merge** all of the fields `VANILLA` into your current preset. Notice that you refer to this variable by prefixing it with a `$`.
+```
+$VANILLA: ALL
+```
+
+This statement can be read as `merge ALL fields from VANILLA`. It will place every key-value pair inside of the variable at this level, including `dimensions`, `tunnels`, `ravines`, and more. This variable is stored inside of `imports/defaults.cave` and **can be edited** to apply changes to every preset that depends on it. 
+
+## A quick look at variables
+
+You should understand that `VANILLA` is the **only global variable** provided by Cave Generator. Any other variable must be **imported** manually. Here's how that would look:
 ```
 imports: [
   defaults.cave
 ]
 ```
-It's important to keep this statement at the top of your file. This is not a hard requirement for the file to work, but placing it anywhere else means that readers have to scan the entire file before they know where your variables are coming from.
 
-The next step is to **merge** some of the vanilla fields into your current preset. `defaults.cave` stores the entire vanilla preset in a variable called `VANILLA`. Here's how you can apply **all** of its fields to your preset:
+This statement **imports** all of the fields inside of `imports/defaults.cave` into the current preset for use as variables. Now you can use them like this:
 ```
 imports: [
   defaults.cave
 ]
 $VANILLA: ALL
 ```
+
+It's important to keep this statement at the top of your file. This is not a hard requirement for the file to work, but placing it anywhere else means that readers have to scan the entire file before they know where your variables are coming from.
+
 We'll discuss how these [imports](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Imports) and [merge statements](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Variables) work in greater detail at a later time. For now, this is probably the most common use of imports and merges because it sets your current preset into a *vanilla-like* state. You'll see a some very similar statements in several of the example presets for this exact reason.
 
 ### Note:
 > Because `imports` is an array with only one element, you *can* write it in shorthand, like this: `imports: defaults.cave`. The merge statement, `$VANILLA: ALL`, is also technically an array, but it is collapsed here to help clarify its purpose; we are *not* specifying which values to merge.
-
-## Keeping it simple
-
-This variable, `VANILLA`, is the only **global variable**. This means that you do not need to import it if you want to save time. It is clear enough where `VANILLA` is coming from when not imported because it is used in so many presets. However, if you would like to import **any other variable**, you will need to import it manually.
-
-It is perfectly acceptable to just write this line at the top of your file to import all of the vanilla settings:
-```
-$VANILLA: ALL
-```
 
 ## Working with minimal entities
 
