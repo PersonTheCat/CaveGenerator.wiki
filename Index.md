@@ -78,6 +78,7 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
   - [Using FastNoise in Cave Generator](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#using-fastnoise-in-cave-generator)
   - [2-dimensional noise settings](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#2-dimensional-noise-settings)
   - [3-dimensional noise settings](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#3-dimensional-noise-settings)
+  - [Special types](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#special-types)
 
 ## Continue reading
 
