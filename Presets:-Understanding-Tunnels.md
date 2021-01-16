@@ -45,6 +45,38 @@ tunnels: {
 }
 ```
 
+## Tunnel rooms
+
+At the center of each cave system, a **room** is placed. Rooms are essentially just singular spheres. You can configure their size with the following values: 
+```
+rooms: {
+  scale: 6
+  scaleY: 0.5
+}
+```
+
+This **room** has a radius of 6 and a vertical ratio of 0.5, which yields a vertical radius of 3. 
+
+#### Note:
+
+> You can only have 1 room per preset and it will apply to **all of your tunnels**. My hope is that you'll be able to reuse them in the next version (0.19) by placing them directly inside of your tunnel objects, but this is **not yet possible**.
+
+## Ravines
+
+Ravines are just like tunnels, with two exceptions:
+
+* By default, their vertical scale (or `scaleY`) is much higher (default: 3). And,
+* Their horizontal scale is affected by some kind of noise. 
+
+Cave Generator lets you either stick with the regular noise (by doing nothing) or provide a `noise2D` generator to produce smoother walls, like this:
+```
+ravines: {
+  noise2D: {}
+}
+```
+
+We'll discuss noise generation on a [later page](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Noise-Types)
+
 ## Continue reading
 
 [Continue to presets: basic configuration](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration)
