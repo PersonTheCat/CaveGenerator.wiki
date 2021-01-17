@@ -167,7 +167,7 @@ clusters: {
 }
 ```
 
-The last thing you have to do is add the same seed, `l337`, into the original preset. What you'll see now is that your `OCEAN` caverns will always line up perfectly with your `HILLS` caverns.
+The last thing you have to do is add the same seed, `1337`, into the original preset. What you'll see now is that your `OCEAN` caverns will always line up perfectly with your `HILLS` caverns.
 
 ## A better way to work with seeds
 
