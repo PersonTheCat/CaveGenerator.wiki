@@ -50,7 +50,7 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
 * [Presets: Understanding Tunnels](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels)
   - [A deeper look at tunnels](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels#a-deeper-look-at-tunnels)
   - [Tunnel rooms](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels#tunnel-rooms)
-  - [Ravines])(https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels#ravines)
+  - [Ravines](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels#ravines)
 * [Presets: Basic Configuration](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration)
   - [Moving on](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#moving-on)
   - [Merging vanilla features](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Basic-Configuration#merging-vanilla-features)
