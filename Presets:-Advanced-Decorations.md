@@ -85,7 +85,6 @@ At this point, go ahead and hit `/cave reload && jump` to reload everything and 
 
 The next thing to do is create or copy whichever kind of caverns you want into `noise3D`. I'll just copy from `caverns.cave` to keep it simple. Here's how that looks:
 ```
-```
 biomes: {
   types: HILLS
 }
