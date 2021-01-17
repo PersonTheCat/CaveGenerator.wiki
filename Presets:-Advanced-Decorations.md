@@ -120,13 +120,130 @@ And that's it! These caverns aren't quite as advanced as the regular `caverns`, 
 
 Every noise block can contain an optional `seed` which is used to **generate** a new, unique seed for each world. You can use this feature to explicitly declare which features should line up. 
 
-In this example. We'll create an additional cluster in a **new preset** which shares the same seed.
+In this example. We'll create an additional cluster in a **new preset** which shares the same seed. 
 
-Stub
+Here's another version of the biome clusters which only spawns in ocean biomes. We'll set this one up to be shorter, so it never cuts into the water:
+```
+biomes: {
+  types: OCEAN
+}
+clusters: {
+  states: air
+  chance: 0.8
+  radiusX: 20
+  radiusY: 10
+  radiusZ: 20
+  radiusVariance: 5
+  startHeight: 20
+  heightVariance: 3
+  noise3D: {
+    frequency: 0.02
+    scale: 0.35
+    scaleY: 0.4
+  }
+}
+```
+
+Now, let's setup a common `seed` in both of these presets. Which number you pick doesn't really matter, but it shouldn't be too long. Anything higher than 2^15 (32768) will probably overflow and yield different results than you're expecting. This will do:
+```
+biomes: {
+  types: OCEAN
+}
+clusters: {
+  states: air
+  chance: 0.8
+  radiusX: 20
+  radiusY: 10
+  radiusZ: 20
+  radiusVariance: 5
+  startHeight: 20
+  heightVariance: 3
+  noise3D: {
+    frequency: 0.02
+    scale: 0.35
+    scaleY: 0.4
+    seed: 1337
+  }
+}
+```
+
+The last thing you have to do is add the same seed, `l337`, into the original preset. What you'll see now is that your `OCEAN` caverns will always line up perfectly with your `HILLS` caverns.
+
+## A better way to work with seeds
+
+A better way to write your seeds is to create **variables** for them. This way, you can see exactly where they're coming from and how they're related without having to think about which *numbers* match. You'll also get a helpful error that your variable is undefined if you type it incorrectly, which you *won't* get when you're typing regular numbers. 
+
+This seed is used in two separate files, so we'll have to create an **import** file that can be reused in both presets. Let's create a file called `imports/seeds.cave`. The name isn't really important; just call it whatever you like.
+
+Everything at the root level of this new file is a **variable** implicitly. It's a good practice to put your variables in uppercase to help distinguish them from regular fields. I'll create a new variable for this seed and call it `EXTRA_CAVERNS_SEED`, like this:
+```
+EXTRA_CAVERNS_SEED: 1337
+```  
+
+Remember that this is just regular JSON data and you **can** write this in a regular `.json` file, if you like. Here's how that would look:
+```
+{
+  "EXTRA_CAVERNS_SEED": 1337
+}
+```
+
+Now all you have to do is **import** this variable in any preset that uses it. For this example, I'll use a syntax that explicitly tells the reader where this variable is coming from, so that no questions are asked. Here's how that looks in my ocean caverns preset:
+```
+imports: [
+  seeds.cave::EXTRA_CAVERNS_SEED
+]
+biomes: {
+  types: OCEAN
+}
+clusters: {
+  states: air
+  chance: 0.8
+  radiusX: 20
+  radiusY: 10
+  radiusZ: 20
+  radiusVariance: 5
+  startHeight: 20
+  heightVariance: 3
+  noise3D: {
+    frequency: 0.02
+    scale: 0.35
+    scaleY: 0.4
+    seed: 1337
+  }
+}
+```
+
+Now all we have to do is use it!
+```
+imports: [
+  seeds.cave::EXTRA_CAVERNS_SEED
+]
+biomes: {
+  types: OCEAN
+}
+clusters: {
+  states: air
+  chance: 0.8
+  radiusX: 20
+  radiusY: 10
+  radiusZ: 20
+  radiusVariance: 5
+  startHeight: 20
+  heightVariance: 3
+  noise3D: {
+    frequency: 0.02
+    scale: 0.35
+    scaleY: 0.4
+    seed: $EXTRA_CAVERNS_SEED
+  }
+}
+```
+
+Hopefully, you can see how variables enable us to attribute meaning to arbitrary values. You should use them **any time** you have multiple fields intentionally sharing the same value. We'll talk about this in greater detail on the next page.
 
 #### Note:
 
-> In 0.19, it will be possible to override biomes per object, and thus this will be possible in a single preset. The variable system introduced in 0.18 is intended to help you shrink some larger objects and thus make them a little easier to read. This has always been the holdup with adding more restrictions to each object.
+> In 0.19, it will be possible to override biomes per object, and thus all of this will be possible in a single preset. The variable system introduced in 0.18 is intended to help you shrink some larger objects and thus make them a little easier to read. This has always been the holdup with adding more restrictions to each object.
 
 ## Continue reading
 
