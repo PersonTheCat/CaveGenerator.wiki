@@ -83,6 +83,9 @@ clusters: {
 
 At this point, go ahead and hit `/cave reload && jump` to reload everything and teleport into new terrain to see how it looks. You may have to fly around a bit to find the biome you're looking for. This will give you an idea of where your caves can spawn.
 
+Here's a screenshot of how this looks:
+<Todo: get screenshot>
+
 The next thing to do is create or copy whichever kind of caverns you want into `noise3D`. I'll just copy from `caverns.cave` to keep it simple. Here's how that looks:
 ```
 biomes: {
@@ -105,11 +108,25 @@ clusters: {
 }
 ```
 
+Here's how that looks for me:
+<Todo: get screenshot>
+
+And another example with different settings:
+<Todo: get screenshot>
+
 And that's it! These caverns aren't quite as advanced as the regular `caverns`, as they're missing `ceiling` and `floor` noise and don't take advantage of `caveBlocks`, but they're able to spawn uniquely in whichever biomes you decide. You can add some extra wide open spaces like this in your hills biomes or have `euclids_tunnels` spawn only in forest biomes. Get creative with it and then head over to the [Discord server](https://discord.gg/UNsXfvA) to show everyone what you made!
 
 ## Using seeds to share noise
 
+Every noise block can contain an optional `seed` which is used to **generate** a new, unique seed for each world. You can use this feature to explicitly declare which features should line up. 
+
+In this example. We'll create an additional cluster in a **new preset** which shares the same seed.
+
 Stub
+
+#### Note:
+
+> In 0.19, it will be possible to override biomes per object, and thus this will be possible in a single preset. The variable system introduced in 0.18 is intended to help you shrink some larger objects and thus make them a little easier to read. This has always been the holdup with adding more restrictions to each object.
 
 ## Continue reading
 
