@@ -369,7 +369,7 @@ And that's it for this example! Here are some other settings inside of `structur
 * `minHeight`, which sets the lowest y-coordinate **source block** for this structure.
 * `minHeight`, which sets the highest y-coorindate source block.
 * `solidMatchers`, which is like `airMatchers`, but instead locates solid blocks of any kind.
-* `nonSolidMatchers, which locates non-solid blocks of any kind.
+* `nonSolidMatchers`, which locates non-solid blocks of any kind.
 * `waterMatchers`, which looks for water blocks.
 * `rotateRandomly`, which rotates the structure to a random orientation. And,
 * `debugSpawns`, which will record each source block matched for this structure in the log.
