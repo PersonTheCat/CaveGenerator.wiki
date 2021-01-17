@@ -83,6 +83,10 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
   - [2-dimensional noise settings](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#2-dimensional-noise-settings)
   - [3-dimensional noise settings](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#3-dimensional-noise-settings)
   - [Special types](https://github.com/PersonTheCat/CaveGenerator/wiki/FastNoise#special-types)
+* [Presets: Decorations](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Decorations)
+  - [Clusters](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Decorations#clusters)
+  - [Large stalactites](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Decorations#large-stalactites)
+  - [Structures](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Decorations#structures
 * [Presets: Advanced Tunnels](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Advanced-Tunnels)
   - [Getting started](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Advanced-Tunnels#getting-started)
   - [Advanced tunnel generation](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Advanced-Tunnels#advanced-tunnel-generation)
