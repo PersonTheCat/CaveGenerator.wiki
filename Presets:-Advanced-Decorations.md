@@ -1,5 +1,115 @@
 ## Getting started
 
+In this article, we'll focus on a couple of *unusual* ways you can apply decorators to your world.
+
+## Cluster-based caverns
+
+One of the most highly requested features for this mod is biome-restricted caverns. At one point in time, this was possible. Unfortunately, this feature was *very* far from perfect and thus it was removed altogether. You can force your regular `caverns` to follow biome restrictions by setting `forceEnableCavernBiomes` to `true` in your config file, but this will leave flat walls *all over the place*. 
+
+Some users have come up with a few **extremely** creative ways around this problem, but they are highly convoluted and not likely to perform well. Another solution is to emulate the behavior using **clusters**. 
+
+We'll start with a preset that only spawns in hills biomes.
+```
+biomes: {
+  types: HILLS
+}
+```
+
+The first thing we'll do is create some clusters that place air underground. This way we can easily see where they're cut off. 
+```
+biomes: {
+  types: HILLS
+}
+clusters: {
+  states: air
+}
+```
+
+We'll also make them pretty large and have them spawn in almost every chunk, so that everything is covered. The generator is optimized to stop running as soon as a block is placed, but you should still try to reduce these numbers as much as possible to be more efficient.
+```
+biomes: {
+  types: HILLS
+}
+clusters: {
+  states: air
+  chance: 0.75
+}
+```
+
+The next thing we'll do is place them in the very center of the terrain and try to make them stretch from y=12 to y=55 or so. They shouldn't stretch down very far because they don't use `caveBlocks` and thus would cut through any lava you have down there.
+```
+biomes: {
+  types: HILLS
+}
+clusters: {
+  states: air
+  chance: 0.75
+  radiusY: 23
+  startHeight: 36
+}
+```
+
+These should be fairly wide, but not too wide. We're essentially trying to produce *curvy walls*. 
+```
+biomes: {
+  types: HILLS
+}
+clusters: {
+  states: air
+  chance: 0.75
+  radiusX: 30
+  radiusY: 23
+  radiusZ: 30
+  startHeight: 36
+}
+```
+
+Let's add just a small amount of variance to these values. We don't want everything to be perfectly smooth, but too much variation will create wedges instead of curves. 
+```
+biomes: {
+  types: HILLS
+}
+clusters: {
+  states: air
+  chance: 0.75
+  radiusX: 30
+  radiusY: 23
+  radiusZ: 30
+  radiusVariance: 5
+  startHeight: 36
+  heightVariance: 6
+}
+```
+
+At this point, go ahead and hit `/cave reload && jump` to reload everything and teleport into new terrain to see how it looks. You may have to fly around a bit to find the biome you're looking for. This will give you an idea of where your caves can spawn.
+
+The next thing to do is create or copy whichever kind of caverns you want into `noise3D`. I'll just copy from `caverns.cave` to keep it simple. Here's how that looks:
+```
+```
+biomes: {
+  types: HILLS
+}
+clusters: {
+  states: air
+  chance: 0.75
+  radiusX: 30
+  radiusY: 23
+  radiusZ: 30
+  radiusVariance: 5
+  startHeight: 36
+  heightVariance: 6
+  noise3D: {
+    frequency: 0.02
+    scale: 0.35
+    scaleY: 0.4
+  }
+}
+```
+
+And that's it! These caverns aren't quite as advanced as the regular `caverns`, as they're missing `ceiling` and `floor` noise and don't take advantage of `caveBlocks`, but they're able to spawn uniquely in whichever biomes you decide. You can add some extra wide open spaces like this in your hills biomes or have `euclids_tunnels` spawn only in forest biomes. Get creative with it and then head over to the [Discord server](https://discord.gg/UNsXfvA) to show everyone what you made!
+
+## Using seeds to share noise
+
 Stub
 
 ## Continue reading
