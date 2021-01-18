@@ -6,7 +6,7 @@ Now that you've got some basic features up and running, let's look at some more 
 
 One common way to setup your presets is to treat them as overrides for a vanilla-style generator. Cave Generator provides an implicit global **variable** called `VANILLA`, which stores all of the default values in a reusable format. 
 
-Here's how you can **merge** all of the fields `VANILLA` into your current preset. Notice that you refer to this variable by prefixing it with a `$`.
+Here's how you can **merge** all of the fields from `VANILLA` into your current preset. Notice that you refer to this variable by prefixing it with a `$`.
 ```
 $VANILLA: ALL
 ```
