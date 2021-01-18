@@ -15,10 +15,10 @@ replaceableBlocks: [ "stone", "dirt" ]
 replaceDecorators: true
 caveBlocks: []
 wallDecorators: []
-rooms: { "scale": 0 }
+rooms: { scale: 0 }
 tunnels: []
 ravines: []
-caverns: { "enabled": false }
+caverns: { enabled: false }
 structures: []
 clusters: []
 stoneLayers: []
