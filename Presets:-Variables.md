@@ -134,7 +134,7 @@ tunnels: $TUNNELS
 
 ## Better imports
 
-In general, presets are much easier to understand when you can see **exactly** where each preset is coming from.
+In general, presets are much easier to understand when you can see **exactly** where each value is coming from.
 
 Let's import these variables individually using the `::` operator. **whitespace does not matter**. Here's how that would look:
 ```
