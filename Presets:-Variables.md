@@ -221,6 +221,10 @@ $VANILLA: ALL
 
 ## Merge overrides
 
+#### Temporary note:
+
+> Todo: 0.18 is currently being held up because I am planning to reverse the override order before this system comes out. The way I want it to work instead is that the **last** field always takes precedence and becomes the override. This was an oversight which made merging to the root level impractical, because anything defined thereafter would be ignored.
+
 When merging fields into an object, the order in which they are placed is important. **Whichever field is declared first has the highest priority** and is considered an **override**.
 
 Take a look at this example: 
