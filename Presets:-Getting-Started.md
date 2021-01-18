@@ -1,6 +1,6 @@
 ## Create a file
 
-The first thing to do is create a new file an extend it with either `.cave` or `.hjson` *or* `.json` if you want to use the regular JSON syntax. That's it! This is just a regular text file that you can open with any text editor, e.g. Notepad, Notepad++, Sublime, or use the [official linter](https://hjson.github.io/try.html) online for the best syntax highlighting available.
+The first thing to do is create a new file and extend it with either `.cave` or `.hjson` *or* `.json` if you want to use the regular JSON syntax. That's it! This is just a regular text file that you can open with any text editor, e.g. Notepad, Notepad++, Sublime, or use the [official linter](https://hjson.github.io/try.html) online for the best syntax highlighting available.
 
 ## Your new preset
 
