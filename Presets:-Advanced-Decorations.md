@@ -118,7 +118,7 @@ And that's it! These caverns aren't quite as advanced as the regular `caverns`, 
 
 ## Using seeds to share noise
 
-Every noise block can contain an optional `seed` which is used to **generate** a new, unique seed for each world. You can use this feature to explicitly declare which features should line up. 
+Every noise block can contain an optional `seed` which is used to **generate** a new, unique seed for each world. You can use this value to explicitly declare which features should line up. 
 
 In this example. We'll create an additional cluster in a **new preset** which shares the same seed. 
 
