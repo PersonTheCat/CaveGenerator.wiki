@@ -78,6 +78,7 @@ clusters: [
 stoneLayers: [
   {
     state: stone
+    maxHeight: 0
   }
 ]
 largeStalactites: [
