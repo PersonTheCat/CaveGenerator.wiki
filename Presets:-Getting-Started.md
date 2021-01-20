@@ -68,6 +68,14 @@ caveBlocks: {
 }
 ```
 
+## Preset Tester and Syntax Helper
+
+Cave Generator comes with a couple of utilities that print diagnostics in your log. These tools will inform you of which fields have and have not been used in your presets. They will also tell you if you have any unusual values and detect a couple of poor user-ended optimizations.
+
+Make sure to read the log every time you reload your presets or start your game. These can be very helpful in debugging. 
+
+<Todo: example screenshots>
+
 ## Continue reading
 
 [Continue to presets: understanding tunnels](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels)
