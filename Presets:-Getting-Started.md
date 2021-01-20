@@ -74,7 +74,42 @@ Cave Generator comes with a couple of utilities that print diagnostics in your l
 
 Make sure to **read the log** every time you reload your presets or start your game. These can be very helpful in debugging. 
 
-<Todo: example screenshots>
+Here's an example of a preset which has loaded with no issues:
+```
+### Begin testing stone_clusters_test ###
+ --- Json diagnostics ---
+The following fields were found in stone_clusters_test. If you do not see one, you may have accidentally commented it out.
+ * dimensions
+ * biomes
+ * replaceableBlocks
+ * rooms
+ * caveBlocks
+ * tunnels
+ * ravines
+ * enabled
+ * clusters
+No unused fields were detected inside of stone_clusters_test
+ --- Logic and syntax diagnostics ---
+### stone_clusters_test testing complete ###
+```
+
+And another preset which contains some unused fields:
+```
+The following fields were never used by ravine_test. Any field listed below has no effect whatsoever.
+ * tunnelsBak
+ * tunnelsBak.systemChance
+ * tunnelsBak.noiseYReduction
+ * oldclusters
+ * oldclusters[0].states
+ * oldclusters[0].chance
+```
+
+And one more example which contains a few errors:
+```
+ --- Logic and syntax diagnostics ---
+Poor chance @ largeStalactites[state=minecraft:leaves[check_decay=false,decayable=true,variant=oak]]. Use a value between 0 and 1.
+Unnecessary block @ replaceableBlocks. Unless it is placed by a different preset or mod, minecraft:stone[variant=granite] does not exist when this array is used.
+```
 
 ## Continue reading
 
