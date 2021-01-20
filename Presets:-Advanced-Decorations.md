@@ -109,10 +109,12 @@ clusters: {
 ```
 
 Here's how that looks for me:
-<Todo: get screenshot>
+
+<img src="https://i.imgur.com/N2YqSmZ.png" width=480 alt="biome blobs"></img>
 
 And another example with different settings:
-<Todo: get screenshot>
+
+<img src="https://i.imgur.com/f1LgV52.png" width=480 alt="biome euclid's tunnels"></img>
 
 And that's it! These caverns aren't quite as advanced as the regular `caverns`, as they're missing `ceiling` and `floor` noise and don't take advantage of `caveBlocks`, but they're able to spawn uniquely in whichever biomes you decide. You can add some extra wide open spaces like this in your hills biomes or have `euclids_tunnels` spawn only in forest biomes. Get creative with it and then head over to the [Discord server](https://discord.gg/UNsXfvA) to show everyone what you made!
 
