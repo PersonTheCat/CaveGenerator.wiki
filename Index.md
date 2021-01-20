@@ -47,6 +47,7 @@ Below is a list of pages and subtopics so that you can jump to exactly what you'
   - [Adding features](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started#adding-features)
   - [Adding decorations](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started#adding-decorations)
   - [Keeping your preset neat](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started#keeping-your-preset-neat)
+  - [Preset Tester and Syntax Helper](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Getting-Started#preset-tester-and-syntax-helper)
 * [Presets: Understanding Tunnels](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels)
   - [A deeper look at tunnels](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels#a-deeper-look-at-tunnels)
   - [Tunnel rooms](https://github.com/PersonTheCat/CaveGenerator/wiki/Presets:-Understanding-Tunnels#tunnel-rooms)
