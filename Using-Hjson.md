@@ -19,7 +19,7 @@ This converts the following example,
     "dogs",
     "chocolate",
     "Jessica from grade school"
-  ]
+  ],
   "description": "An actual human cat.\nHe resides solely in the dark box." 
 }
 ```
