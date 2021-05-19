@@ -4,6 +4,11 @@ This is the **primary source** of information about the mod and how you can get 
 
 **Cave Generator** is a powerful and customizable replacement for Mojang's now-obsolete cave generation algorithm, prior to 1.13. It is and has been in **beta** status for a very long time. Realistically speaking, **it will never hit release status**. What this implies for the end user is that **things may change** and you should probably be aware of that before getting started.
 
+## Important Notice:
+
+Cave Generator 1.0 *just* came out. This wiki is currently out of date. It is missing a bunch of new features, commands, and uses quite a few
+incorrect keys. Following this guide is still okay for the time being, as your old presets will be automatically transformed. I'll work on updating this guide as soon as I can. If you'd like to help, send me a message on GitHub or on [Discord](https://discord.gg/UNsXfvA). Thanks!
+
 ## What can it do?
 
 Short answer: *a lot*. 
